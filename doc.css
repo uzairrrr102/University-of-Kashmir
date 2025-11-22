@@ -1,0 +1,27 @@
+.grid{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 50px  50px 50px;
+    row-gap: 5px;
+    column-gap: 5px;
+}
+.grids{
+    background-color: coral;
+    font-size: 23px;
+    padding-left: 18%;
+    padding-top: 10%;
+    border-radius: 5px;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.flexx{
+    font-size: 25px;
+    background-color: cornflowerblue;
+    box-shadow: 10px 20px rebeccapurple;
+
+}
+p{
+line-height: 40px;
+}
